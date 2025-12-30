@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvCurrentRole"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Текущая роль: USER"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Выберите новую роль:"
+        android:textSize="14sp"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnRoleUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Пользователь (USER)"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="@color/green_primary"/>
+
+    <Button
+        android:id="@+id/btnRoleGuide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Гид (GUIDE)"
+        android:layout_marginBottom="8dp"
+        android:backgroundTint="@color/blue_light"/>
+
+    <Button
+        android:id="@+id/btnRoleAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Администратор (ADMIN)"
+        android:backgroundTint="@color/orange"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="USER - обычный пользователь\nGUIDE - может создавать туры\nADMIN - полный доступ"
+        android:textSize="12sp"
+        android:textColor="@color/gray"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

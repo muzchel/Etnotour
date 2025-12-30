@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F8F9FA">
+
+    <!-- Заголовок -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🔔 Уведомления"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="@color/white"
+        android:elevation="4dp" />
+
+    <!-- Панель управления -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:background="@color/white"
+        android:layout_marginTop="1dp">
+
+        <!-- Кнопка теста всех уведомлений -->
+        <Button
+            android:id="@+id/btnTestAll"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="Тест всех уведомлений"
+            android:backgroundTint="#4CAF50"
+            android:textColor="@android:color/white"
+            android:padding="12dp" />
+
+        <!-- Кнопка очистки -->
+        <Button
+            android:id="@+id/btnClearAll"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="Очистить все"
+            android:backgroundTint="#F44336"
+            android:textColor="@android:color/white"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+    <!-- Сообщение если нет уведомлений -->
+    <TextView
+        android:id="@+id/textNoNotifications"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📭 У вас пока нет уведомлений\n\nЗдесь будут отображаться:\n• Напоминания о турах\n• Сообщения от гидов\n• Новые туры\n• Изменения расписания\n• Персональные сообщения"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:textColor="#666"
+        android:lineSpacingExtra="6dp"
+        android:padding="48dp"
+        android:visibility="visible" />
+
+    <!-- Список уведомлений -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerNotifications"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:visibility="gone"
+        android:padding="8dp" />
+
+</LinearLayout>

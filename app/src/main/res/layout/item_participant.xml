@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 🔥 ИСПРАВЬТЕ ID НА textParticipantName -->
+        <TextView
+            android:id="@+id/textParticipantName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Имя Фамилия"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black" />
+
+        <!-- 🔥 ИСПРАВЬТЕ ID НА textParticipantEmail -->
+        <TextView
+            android:id="@+id/textParticipantEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="email@example.com"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- 🔥 ИСПРАВЬТЕ ID НА textParticipantPhone -->
+        <TextView
+            android:id="@+id/textParticipantPhone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="+7 999 000-00-00"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- 🔥 ДОБАВЬТЕ ДОПОЛНИТЕЛЬНЫЕ ПОЛЯ -->
+        <TextView
+            android:id="@+id/textBookingDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="📅 Дата: "
+            android:textSize="14sp"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/textBookingStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💬 Статус: "
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+
+        <!-- 🔥 ДОБАВЬТЕ КНОПКИ ЕСЛИ НУЖНО -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp">
+
+            <Button
+                android:id="@+id/btnConfirm"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Подтвердить"
+                android:layout_marginEnd="4dp"
+                android:backgroundTint="@color/green_primary" />
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Отменить"
+                android:layout_marginStart="4dp"
+                android:backgroundTint="@color/red" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

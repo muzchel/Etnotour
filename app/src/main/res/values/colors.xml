@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pink">#FFFF34FF</color>
+    <color name="green_primary">#4CAF50</color>
+    <color name="green_dark">#388E3C</color>
+    <color name="green_light">#A5D6A7</color>
+    <color name="gray">#555555</color>
+    <color name="orange">#ffa500</color>
+    <color name="blue_light">#42aaff</color>
+    <color name="red">#ff0000</color>
+    <color name="colorPrimary">#4CAF50</color>  <!-- Или любой другой цвет -->
+    <color name="colorPrimaryContainer">#E8F5E9</color>
+    <!-- УДАЛИТЕ этот селектор отсюда! -->
+</resources>

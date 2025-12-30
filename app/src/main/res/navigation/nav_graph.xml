@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.Etnotour.UI.HomeFragment"
+        android:label="Главная" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.Etnotour.UI.ProfileFragment"
+        android:label="Профиль" />
+    <fragment
+        android:id="@+id/nav_my_bookings"
+        android:name="com.example.Etnotour.UI.UserBookingsFragment"
+        android:label="Мои бронирования"
+        tools:layout="@layout/fragment_user_bookings" />
+
+    <!-- 🔥 НОВЫЙ ФРАГМЕНТ УВЕДОМЛЕНИЙ -->
+    <fragment
+        android:id="@+id/navigation_notifications"
+        android:name="com.example.Etnotour.UI.NotificationsFragment"
+        android:label="Уведомления"
+        tools:layout="@layout/fragment_notifications" />
+
+</navigation>

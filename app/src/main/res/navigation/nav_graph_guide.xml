@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_guide"
+    app:startDestination="@id/guideToursFragment">
+
+    <fragment
+        android:id="@+id/guideToursFragment"
+        android:name="com.example.Etnotour.UI.guide.GuideToursFragment"
+        android:label="Мои туры"
+        tools:layout="@layout/fragment_guide_tours" />
+
+    <fragment
+        android:id="@+id/createTourFragment"
+        android:name="com.example.Etnotour.UI.guide.CreateTourFragment"
+        android:label="Создать тур"
+        tools:layout="@layout/fragment_create_tour_with_photos" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.Etnotour.UI.ProfileFragment"
+        android:label="Профиль" />
+
+</navigation>

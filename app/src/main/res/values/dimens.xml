@@ -1,0 +1,6 @@
+<resources>
+    <!-- Другие размеры -->
+
+    <!-- Добавьте это: -->
+    <dimen name="dialog_padding">16dp</dimen>
+</resources>

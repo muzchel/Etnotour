@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/nav_tours">
+
+    <fragment
+        android:id="@+id/nav_tours"
+        android:name="com.example.Etnotour.UI.admin.AdminToursFragment"
+        android:label="Туры"
+        tools:layout="@layout/fragment_admin_tours" />
+
+    <fragment
+        android:id="@+id/nav_bookings"
+        android:name="com.example.Etnotour.UI.admin.AdminBookingsFragment"
+        android:label="Бронирования"
+        tools:layout="@layout/fragment_admin_bookings" />
+
+    <fragment
+        android:id="@+id/nav_users"
+        android:name="com.example.Etnotour.UI.admin.AdminUsersFragment"
+        android:label="Пользователи"
+        tools:layout="@layout/fragment_admin_users" />
+
+    <fragment
+        android:id="@+id/nav_reviews"
+        android:name="com.example.Etnotour.UI.admin.AdminReviewsFragment"
+        android:label="Отзывы"
+        tools:layout="@layout/fragment_admin_reviews" />
+
+    <fragment
+        android:id="@+id/nav_stats"
+        android:name="com.example.Etnotour.UI.admin.AdminStatsFragment"
+        android:label="Статистика"
+        tools:layout="@layout/fragment_admin_stats" />
+
+    <fragment
+        android:id="@+id/nav_logout"
+        android:name="com.example.Etnotour.UI.admin.AdminLogoutFragment"
+        android:label="Выход"
+        tools:layout="@layout/fragment_admin_logout" />
+</navigation>

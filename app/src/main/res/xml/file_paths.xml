@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Для DCIM/Screenshots -->
+    <external-path
+        name="external_storage_root"
+        path="." />
+
+    <!-- Для разных типов путей -->
+    <external-files-path
+        name="external_files"
+        path="." />
+
+    <cache-path
+        name="cache"
+        path="." />
+
+    <external-cache-path
+        name="external_cache"
+        path="." />
+
+    <files-path
+        name="files"
+        path="." />
+
+    <!-- 🔥 Добавьте специфичные пути -->
+    <root-path
+        name="root"
+        path="." />
+
+    <!-- Для скриншотов -->
+    <external-path
+        name="screenshots"
+        path="DCIM/Screenshots/" />
+
+    <external-path
+        name="dcim"
+        path="DCIM/" />
+
+    <external-path
+        name="pictures"
+        path="Pictures/" />
+
+    <external-path
+        name="downloads"
+        path="Download/" />
+</paths>
